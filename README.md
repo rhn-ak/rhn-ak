@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+
+- 🔭 I’m currently working on Personal Home projects to make my life easier.
+- 🌱 I’m currently learning Python.
+  
 <!--
 **rhn-ak/rhn-ak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
